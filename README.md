@@ -5,14 +5,11 @@
   <h1>Xin chào, I'm Pham Nhat Huy 🌾</h1>
 
   <a href="https://github.com/PNHuy08">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Merriweather&weight=700&size=22&duration=3200&pause=900&color=F0E1C0&center=true&vCenter=true&width=560&lines=Web+Developer;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Java+%C2%B7+JavaFX+%C2%B7+MySQL;Learning+React+next+%F0%9F%8C%B1" />
-      <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=700&size=22&duration=3200&pause=900&color=5B4B24&center=true&vCenter=true&width=560&lines=Web+Developer;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Java+%C2%B7+JavaFX+%C2%B7+MySQL;Learning+React+next+%F0%9F%8C%B1" alt="Web Developer · HTML · CSS · JavaScript · Java · JavaFX · MySQL · Learning React next" />
-    </picture>
+    <img src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=700&size=22&duration=3200&pause=900&color=F0E1C0&center=true&vCenter=true&width=560&lines=Web+Developer;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Java+%C2%B7+JavaFX+%C2%B7+MySQL;Learning+React+next+%F0%9F%8C%B1" alt="Web Developer · HTML · CSS · JavaScript · Java · JavaFX · MySQL · Learning React next" />
   </a>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=PNHuy08&style=for-the-badge&color=889749&label=PROFILE+VIEWS" alt="Profile views" />
+    <a href="https://phamnhathuy-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./readme/btn-portfolio.svg" alt="Visit my portfolio" height="40" /></a>
   </p>
 
 </div>
@@ -54,7 +51,7 @@ I like building things people can click on — shop pages, login screens, chat w
 <img src="./readme/h-hello.svg" alt="Say hello" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/PNHuy08"><img src="./readme/btn-github.svg" alt="GitHub · PNHuy08" height="54" /></a>
+  <a href="https://phamnhathuy-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="./readme/btn-portfolio.svg" alt="Visit my portfolio" height="40" /></a>
   <!-- More buttons can be added the same way, e.g. an email button. -->
 </p>
 
